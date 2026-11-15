@@ -1,0 +1,2 @@
+#define USE_FAST_PATH 1
+#define BUFFER_SIZE 256

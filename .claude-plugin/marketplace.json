@@ -268,6 +268,32 @@
         "pkm",
         "notes"
       ]
+    },
+    {
+      "name": "codebase-memory",
+      "source": {
+        "source": "git-subdir",
+        "url": "DeusData/codebase-memory-mcp",
+        "path": "plugin",
+        "ref": "main",
+        "sha": "cdfdf26483fa56f4f7d9d85e7c4c3924133b458b"
+      },
+      "description": "程式碼知識圖譜 MCP(獨立選裝,不在任何 bundle 內):把專案索引成本機 SQLite 圖,查符號、呼叫鏈、影響範圍。支援 C、C++、Python、C#、Rust、JS、TS、Perl 等。⚠️ 大型 repo 吃資源,實測:約 800MB 的 C 原始碼要用 fast 模式(4GB RAM、索引檔 3.4GB),預設模式記憶體會衝到 12GB 以上;1.9GB 的 Linux 在 4 核 15GB 機器跑不完。建議用 .cbmignore 排除目錄、設 index_max_files。C 的 #ifdef 只留一個分支,macro 使用處不連結。無遙測。釘在 commit cdfdf26(上游 v0.12.1 的 tag 還沒有 plugin/ 目錄,所以釘 commit)。",
+      "version": "0.12.1",
+      "author": {
+        "name": "DeusData",
+        "url": "https://github.com/DeusData"
+      },
+      "homepage": "https://github.com/DeusData/codebase-memory-mcp",
+      "repository": "https://github.com/DeusData/codebase-memory-mcp",
+      "license": "MIT",
+      "keywords": [
+        "code-intelligence",
+        "knowledge-graph",
+        "mcp",
+        "codebase",
+        "tree-sitter"
+      ]
     }
   ]
 }
