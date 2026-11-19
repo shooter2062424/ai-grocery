@@ -39,6 +39,8 @@ Copyright (c) 2026 shooter2062424
 | `plugins/knowledge-tools/skills/game-theory-skill/` | peterfei | [peterfei/forge-skill-game-theory-skill](https://github.com/peterfei/forge-skill-game-theory-skill) | MIT（上游宣告於 `package.json` 與 README，未附獨立 LICENSE 檔） |
 | `plugins/web-design-tools/skills/web-design-guidelines/` | Vercel | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)（只取 `skills/web-design-guidelines/SKILL.md`） | MIT（上游 README 宣告，無獨立 LICENSE 檔） |
 | `plugins/web-design-tools/skills/awesome-design-md/` | VoltAgent | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT（`LICENSE` 隨附；`SKILL.md` 與索引為本 repo 撰寫，`design-md/` 逐字未改） |
+| `plugins/web-design-tools/skills/line-art-animation/` | JDhruv14 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)（沒收 `media/`、`package-lock.json`、`README.md`） | MIT（`LICENSE` 隨附；`SKILL.md` 只附加繁中觸發詞） |
+| `plugins/knowledge-tools/skills/socratic-tutor/` | Jane Street Group, LLC | [janestreet/agent_skills](https://github.com/janestreet/agent_skills)（只取 `socratic-tutor/`） | MIT（`LICENSE.md` 隨附；`SKILL.md` 只附加繁中觸發詞） |
 | `plugins/agent-essentials/skills/humanizer-zh-tw/` | kevintsai1202 | [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | 以上游 repo 為準（上游再上游：op7418/humanizer-zh、blader/humanizer） |
 | `plugins/agent-essentials/skills/html-artifacts/` | dogum | [dogum/html-artifacts](https://github.com/dogum/html-artifacts) | 以上游 repo 為準 |
 
@@ -74,6 +76,8 @@ Copyright (c) 2026 shooter2062424
 | `asd-ste100` | danyuchn（Dustin Yuchen Teng） | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)，授權 MIT |
 | `flightdeck` | Omri Arnon | [flightdeckhq/flightdeck](https://github.com/flightdeckhq/flightdeck)（子目錄 `plugin`，釘在 v0.8.0），授權 Apache-2.0 |
 | `obsidian` | Obsidian（Steph Ango 等） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)（子目錄 `plugins/obsidian`，未釘版本），授權 MIT |
+| `unslop` | Damir Sokolovsky | [heydamir/unslop](https://github.com/heydamir/unslop)（釘在 commit `620163e`），授權 **CC BY 4.0**（可商用可改，須署名並連回上游） |
+| `pixelfx` | Patch | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)（釘在 commit `5294518`），授權 MIT；`gallery/fonts` 的 Patch Pixel 字型不在 MIT 範圍；部分特效改編自 Sprite Fusion（Hugo Duprez, MIT）與 Hollow Crown（rehan-remade, MIT），見上游 `NOTICE.md` |
 | `codebase-memory` | DeusData | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)（子目錄 `plugin`，釘在 commit cdfdf26），授權 MIT，內含第三方 tree-sitter 文法等見上游 `THIRD_PARTY.md` |
 | `prismantis` | Nahum Litvin | [NahumLitvin/prismantis](https://github.com/NahumLitvin/prismantis)（子目錄 `plugin`，釘在 v0.49.0），授權 MIT，內含第三方色票等見上游 `plugin/THIRD_PARTY_NOTICES.md` |
 | `pstack` | Michael Denyer(移植);原作 Lauren Tan (poteto)、Cursor | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(子目錄 `plugins/pstack`),授權 MIT,上游 `NOTICE.md` 保留各部分原始著作權 |

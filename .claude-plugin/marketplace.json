@@ -294,6 +294,56 @@
         "codebase",
         "tree-sitter"
       ]
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop",
+        "ref": "main",
+        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      },
+      "description": "web-design-tools 相依。把「一看就是 AI 做的」vibecoded 介面改成有自己性格的設計:先從產品本身找出視覺方向,再依序修間距、色彩、圖示、文案、字型、版面、細節與動效。⚠️ 授權 CC BY 4.0:可商用、可改,但要署名 Damir Sokolovsky 並附上游連結。上游很新(約 2 週)且單人維護,釘在 commit 620163e。注意:它的 skill 叫 unslop,pstack 也有一個寫作用的 unslop,用 unslop:unslop 與 pstack:unslop 區分。",
+      "author": {
+        "name": "Damir Sokolovsky",
+        "url": "https://github.com/heydamir"
+      },
+      "homepage": "https://github.com/heydamir/unslop",
+      "repository": "https://github.com/heydamir/unslop",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "design",
+        "ui",
+        "redesign",
+        "frontend",
+        "anti-slop"
+      ]
+    },
+    {
+      "name": "pixelfx",
+      "source": {
+        "source": "github",
+        "repo": "patch-gg/pixelfx",
+        "ref": "main",
+        "sha": "5294518ce7c72e48b6100a744596e0acf57f2826"
+      },
+      "description": "像素風特效與動畫(獨立選裝,不在任何 bundle 內):244 個現成特效(火、爆炸、水、冰、閃電、近戰、投射物等 20 類)、匯出 sprite sheet 給 Godot/Unity/Phaser 等引擎,並有 skill 引導 Claude 用「起草、渲染、看圖、修正」做新特效。需 Node 18 以上,ffmpeg 選用。上游很新且單人維護,釘在 commit 5294518。內附 Patch Pixel 字型不在 MIT 範圍內。",
+      "version": "0.3.1",
+      "author": {
+        "name": "Patch",
+        "url": "https://patch.gg"
+      },
+      "homepage": "https://github.com/patch-gg/pixelfx",
+      "repository": "https://github.com/patch-gg/pixelfx",
+      "license": "MIT",
+      "keywords": [
+        "pixel-art",
+        "vfx",
+        "effects",
+        "animation",
+        "sprite-sheet",
+        "gamedev"
+      ]
     }
   ]
 }

@@ -80,6 +80,7 @@ ai-grocery/
 | ↳ **ai-design-skills** | web-design-tools 相依,來源 [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills)(MIT)。目前含 `landing-page-design`:高轉換 landing page 的完整系統:問診、頁面結構、版型選擇、轉換文案、SEO,加上字型、間距、圓角、背景、hero、icon、動態的嚴格視覺規則(一個 offer、一個受眾、一個主要行動)。 |
 | ↳ **playwright-cli** | web-design-tools 相依,來源 [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)(Apache-2.0)。讓 agent 操作瀏覽器、跑 Playwright 測試。需先 `npm install -g @playwright/cli@latest`。 |
 | ↳ **transitions-dev** | web-design-tools 相依,來源 [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)。32 個可直接貼上的 CSS transition,每個 namespaced 在 `t-*` 並附 `prefers-reduced-motion` guard;另含 `transitions-polish` 做 motion token 校準。⚠️ 可自由用於個人與商業專案,但禁止重新打包散布;Pro transitions 需付費。 |
+| ↳ **unslop** | web-design-tools 相依,來源 [heydamir/unslop](https://github.com/heydamir/unslop)(CC BY 4.0,**需署名**)。把 AI 味介面改成有自己性格的設計。釘在 commit `620163e`。 |
 | **career-tools** | 職涯類工具。目前含 `interview-personality` skill(面試的個人特質 / cultural fit 題:用 Trait → Behaviour → Evidence 三層公式,把 hardworking / team player 這種跟所有人都一樣的形容詞,換成讓面試官看得見「跟你工作是什麼體驗」的具體畫面;從事件回推特質,並針對職位重排順序)。 |
 | **viz-tools** | 資料視覺化與圖解。**Skills**:`archify`(架構圖/工作流程圖/時序圖/資料流圖/狀態機 → 可探索的單檔 HTML + inline SVG,深淺色主題、路徑動畫、可匯出 PNG/JPEG/WebP/SVG/WebM,也吃貼上的 Mermaid、也能讀 repo 照真實程式碼畫)、`lieflat-charts`(模板驅動的 HTML 圖表與 12 套中英文整頁報告,Mono 灰階保底並依資料語義自動選色)。**相依**:`diagram-design`。⚠️ `lieflat-charts` 為 **PolyForm Noncommercial** 授權,僅限非商業用途。 |
 | ↳ **diagram-design** | viz-tools 相依,來源 [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)。品牌化圖表:架構、流程、時序、狀態機、ER/資料模型、時間軸、泳道、象限、雷達、漏斗、樹狀、組織圖、Sankey、魚骨、Wardley map、使用者旅程等數十種版型,輸出 HTML/SVG/PNG,可從網站擷取品牌 token、重畫 .drawio 與 Mermaid。 |
@@ -88,6 +89,7 @@ ai-grocery/
 | **flightdeck** | Agent 可觀測性,**獨立選裝**(不在任何 bundle 內)。把這個 Claude Code session 的每次 LLM 呼叫、工具使用與 MCP 事件即時送到你**自架**的 Flightdeck 儀表板;可選開 token 預算與從儀表板停止 session。⚠️ 要先自己架起 Flightdeck(Docker、Go、Node),沒設定時預設送往 `localhost:4000`;事件會送到你設定的伺服器,只指向你信任的位置。外部參照(`git-subdir`,釘在 v0.8.0),Apache-2.0。 |
 | **obsidian** | Obsidian 官方 skills,**獨立選裝**(不在任何 bundle 內):Obsidian Markdown(wikilink、callout、properties)、Bases、JSON Canvas、Obsidian CLI、Headless(Sync/Publish)、Defuddle 網頁轉乾淨 Markdown、Knap。外部參照(`git-subdir`,跟上游最新版走),MIT。 |
 | **codebase-memory** | 程式碼知識圖譜,**獨立選裝**(不在任何 bundle 內)。把專案索引成本機 SQLite 圖(符號、呼叫鏈、`#include`、macro、常數),讓 Agent 先查圖再改程式。C、C++、Python、C#、Rust、JS、TS、Perl 都實測可建出符號。⚠️ **大型 repo 吃資源**:約 800MB 的 C 原始碼要用 `fast` 模式(約 4GB RAM、索引檔 3.4GB),預設模式記憶體衝到 12GB 以上;1.9GB 的 Linux 在 4 核 15GB 機器跑不完。外部參照(`git-subdir`,釘在 commit cdfdf26),MIT,無遙測。 |
+| **pixelfx** | 像素風特效與動畫,**獨立選裝**(不在任何 bundle 內)。244 個現成特效、sprite sheet 匯出給 Godot/Unity/Phaser,有 skill 引導做新特效。需 Node 18 以上。外部參照(`github`,釘在 commit `5294518`),MIT(內附字型除外)。 |
 
 ## 收錄的別人精華
 
@@ -105,6 +107,8 @@ ai-grocery/
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | danyuchn(Dustin Yuchen Teng) | `asd-ste100` plugin,`agent-essentials` 相依 | ASD-STE100(航太業為防止技師誤讀維修指令而訂的受控英文)借來給「沒有人類可以消歧義」的讀者用:agent 或下游系統要解析的 tool description、錯誤訊息、agent 間指令、system prompt、狀態回報。一詞一義、短句、主動語態、祈使句;附 `ste-lint.py` 對結構規則做機械檢查。 |
 | [flightdeckhq/flightdeck](https://github.com/flightdeckhq/flightdeck) | Omri Arnon | `flightdeck` plugin(獨立選裝,`git-subdir` 指向 `plugin/` 子目錄,釘在 v0.8.0) | 自架的 agent 可觀測與控制平面:每次 LLM 呼叫、工具使用與 MCP 事件即時串流到儀表板,有逐 agent 時間軸與全艦隊即時動態。plugin 本身只有 hook 加一個說明用 skill(8 種 hook 事件、共 23 個 hook);真正的服務要自己架。為什麼沒掛進 `agent-essentials`:它會把整個 session 的事件往外送,必須由使用者自己決定要不要裝、送去哪。為什麼釘版本:上游 marketplace 也釘 v0.8.0。Apache-2.0。 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian(Steph Ango / kepano 等) | `obsidian` plugin(獨立選裝,`git-subdir` 指向 `plugins/obsidian` 子目錄) | Obsidian 官方的 agent skills,共 7 個:obsidian-markdown、obsidian-bases、json-canvas、obsidian-cli、obsidian-headless、defuddle、knap。為什麼沒掛進 `agent-essentials`:只有用 Obsidian 的人才需要。為什麼沒釘版本:上游沒有 git tag,跟最新版走。MIT。 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | Damir Sokolovsky | `unslop` plugin(`github`,`web-design-tools` 相依,釘在 commit `620163e`) | 把 vibecoded 介面改成有自己性格的設計。為什麼釘 commit:上游約 2 週、單人維護、沒有 tag。⚠️ **CC BY 4.0**:可商用可改,要署名並連回上游。 |
+| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Patch | `pixelfx` plugin(獨立選裝,`github`,釘在 commit `5294518`) | 244 個程式碼畫的像素特效與 sprite sheet 匯出,有 skill 引導做新特效。為什麼沒掛進 bundle:只有做像素遊戲或特效的人需要,且約 15MB。為什麼釘 commit:上游很新、沒有 tag。MIT;`gallery/fonts` 的 Patch Pixel 字型不在 MIT 範圍。 |
 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | DeusData | `codebase-memory` plugin(獨立選裝,`git-subdir` 指向 `plugin/` 子目錄,釘在 commit cdfdf26) | 本機程式碼知識圖譜 MCP:索引成 SQLite 圖,查符號、呼叫鏈與影響範圍。plugin 啟動指令是 `npx -y codebase-memory-mcp@0.12.1`。為什麼沒掛進 `agent-essentials`:它會替每個專案建索引並吃大量記憶體與磁碟。**我們的實測(4 核 15GB 機器):** 548MB 的 C# repo 預設模式 275 秒、4.9GB RAM、索引檔 3.9GB;855MB 的 C 原始碼 `fast` 模式 222 秒、4.1GB RAM、索引檔 3.4GB,預設模式記憶體衝到 12GB 以上而中止;1.9GB 的 Linux 跑不完。小型 repo(數十 MB)數秒完成。**使用建議:** 大型 repo 用 `fast` 模式,用 `.cbmignore` 排除目錄,設 `index_max_files`。**C 的限制:** 有索引 `#define`、`static const`、`enum`、`#include`,但 `#ifdef` 只留一個分支,macro 使用處不連結。為什麼釘 commit:上游 v0.12.1 的 tag 還沒有 `plugin/` 目錄,而它是會在背景執行的工具。MIT,無遙測。 |
 | [NahumLitvin/prismantis](https://github.com/NahumLitvin/prismantis) | Nahum Litvin | `prismantis` plugin(獨立選裝,`git-subdir` 指向 `plugin/` 子目錄,釘在 v0.49.0) | 讓 Claude Code 的輸出在終端機裡好看:表格有彩色表頭與對齊、程式碼有語言標頭與複製鈕與語法高亮、能畫流程圖與圖表、17 套主題用 `/prismantis theme <name>` 即時切換。是 Claude Code 的「mod」(TypeScript hook),不是 skill。為什麼沒掛進 `agent-essentials`:它會改變所有人的終端機渲染,不該被相依強制帶入。為什麼釘版本:它直接重畫輸出,main 分支可能比釋出版本新。MIT。 |
 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | Michael Denyer(Claude Code 移植);原作 Lauren Tan (poteto)、Cursor | `pstack` plugin,`agent-essentials` 相依 | 「想跑得快,先挖得深」:寫得少但品質更高、可放心平行化的 agent 工作流。`poteto-mode`、一整排 `principle-*`(攻擊前提、修根因、先建槓桿、讓操作冪等…)、`tdd`、`deslop` / `unslop`、`babysit`、`fix-ci`、`interrogate`、`architect`、`arena` 等 63 個 skill,外加 agents 與 hooks。插件在上游的 `plugins/pstack` 子目錄,用 `git-subdir` 參照。 |
@@ -141,6 +145,8 @@ vendored 時唯一的修改是在 `SKILL.md` frontmatter 的 `description` 後�
 | `game-theory-skill` | peterfei | [peterfei/forge-skill-game-theory-skill](https://github.com/peterfei/forge-skill-game-theory-skill) | MIT(上游未附獨立 LICENSE 檔) | `knowledge-tools` | 博弈論(賽局理論)結構化思維工具。基於 12 個一手來源(佔比 60%)提煉出 6 個核心原理與完整操作協議,把「這是不是博弈」「誰在跟誰博弈」「要不要先出手」變成可以照著走的判斷步驟。 |
 | `web-design-guidelines` | Vercel | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)(只取 `skills/web-design-guidelines/SKILL.md`) | MIT(上游 README 宣告,無獨立 LICENSE 檔) | `web-design-tools` | Web Interface Guidelines 審查:逐條檢查 UI 程式碼的無障礙與 UX,輸出簡潔 `file:line` 清單;規則每次從上游即時抓最新版。 |
 | `awesome-design-md` | VoltAgent | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT | `web-design-tools` | 84 份知名網站的 `DESIGN.md`(色彩、字級、間距、元件、Do / Don't)。「做成像 Stripe / Linear 那樣」不用再憑感覺 —— 讓 agent 讀那份設計系統文件,產出的 UI 跟著同一套 token。 |
+| `line-art-animation` | JDhruv14 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | MIT | `web-design-tools` | 線稿風 SVG/TypeScript 動畫元件(會走路騎車的小人、晝夜循環場景)。沒收 `media/` 示範影片。 |
+| `socratic-tutor` | Jane Street Group | [janestreet/agent_skills](https://github.com/janestreet/agent_skills)(只取 `socratic-tutor/`) | MIT | `knowledge-tools` | 蘇格拉底式家教:診斷、0-5 級技能地圖、間隔複習、期末評測。你明說「教我/考我」才觸發。 |
 | `humanizer-zh-tw` | kevintsai1202(上游 op7418/humanizer-zh、blader/humanizer) | [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | 見上游 repo | `agent-essentials` | 繁中版的去 AI 味:誇大象徵、宣傳語言、破折號過度、三段式法則、否定式排比,一條條抓出來改掉。 |
 | `html-artifacts` | dogum | [dogum/html-artifacts](https://github.com/dogum/html-artifacts) | 見上游 repo | `agent-essentials` | 判斷「這件事該用版面講」而不是硬塞 markdown,然後產出自帶樣式的單檔 HTML。 |
 
@@ -163,7 +169,7 @@ claude plugin install agent-essentials@ai-grocery
 claude plugin install knowledge-tools@ai-grocery
 claude plugin install investing-like-pro@ai-grocery
 claude plugin install finance@ai-grocery
-claude plugin install web-design-tools@ai-grocery   # 會一併帶入 transitions-dev、playwright-cli、ai-design-skills、design
+claude plugin install web-design-tools@ai-grocery   # 會一併帶入 transitions-dev、playwright-cli、ai-design-skills、design、unslop
 claude plugin install career-tools@ai-grocery
 claude plugin install viz-tools@ai-grocery
 claude plugin install content-tools@ai-grocery
@@ -171,6 +177,7 @@ claude plugin install prismantis@ai-grocery        # 終端機顯示 mod,選裝,
 claude plugin install flightdeck@ai-grocery         # 需先自架 Flightdeck 伺服器,選裝
 claude plugin install obsidian@ai-grocery           # Obsidian 官方 skills,選裝
 claude plugin install codebase-memory@ai-grocery    # 程式碼知識圖譜,選裝;大型 repo 見說明
+claude plugin install pixelfx@ai-grocery            # 像素風特效,選裝
 
 # 3. 確認裝好了
 claude plugin list
