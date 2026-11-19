@@ -75,7 +75,7 @@ Copyright (c) 2026 shooter2062424
 | `flightdeck` | Omri Arnon | [flightdeckhq/flightdeck](https://github.com/flightdeckhq/flightdeck)（子目錄 `plugin`，釘在 v0.8.0），授權 Apache-2.0 |
 | `obsidian` | Obsidian（Steph Ango 等） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)（子目錄 `plugins/obsidian`，未釘版本），授權 MIT |
 | `codebase-memory` | DeusData | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)（子目錄 `plugin`，釘在 commit cdfdf26），授權 MIT，內含第三方 tree-sitter 文法等見上游 `THIRD_PARTY.md` |
-| `prismantis` | Nahum Litvin | [NahumLitvin/prismantis](https://github.com/NahumLitvin/prismantis)（子目錄 `plugin`，釘在 v0.46.0），授權 MIT，內含第三方色票等見上游 `plugin/THIRD_PARTY_NOTICES.md` |
+| `prismantis` | Nahum Litvin | [NahumLitvin/prismantis](https://github.com/NahumLitvin/prismantis)（子目錄 `plugin`，釘在 v0.49.0），授權 MIT，內含第三方色票等見上游 `plugin/THIRD_PARTY_NOTICES.md` |
 | `pstack` | Michael Denyer(移植);原作 Lauren Tan (poteto)、Cursor | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(子目錄 `plugins/pstack`),授權 MIT,上游 `NOTICE.md` 保留各部分原始著作權 |
 | `design` | Anthropic | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)（子目錄 `design`），授權 Apache-2.0 |
 | `ai-design-skills` | Elaya | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills)，授權 MIT（其 `landing-page-design` 部分內容改編自 Leonxlnx/taste-skill，MIT） |

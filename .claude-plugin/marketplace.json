@@ -201,10 +201,10 @@
         "source": "git-subdir",
         "url": "NahumLitvin/prismantis",
         "path": "plugin",
-        "ref": "v0.46.0"
+        "ref": "v0.49.0"
       },
-      "description": "終端機顯示 mod(獨立選裝,不在任何 bundle 內)。重畫 Claude Code 的回覆:彩色主題(17 套)、表格、程式碼高亮與複製鈕、流程圖/時序圖/長條圖與折線圖、文字圖形、LaTeX。需要 Claude Code 2.1.287 以上,裝完 /reload 生效。只改外觀,不改行為。釘在 v0.46.0。",
-      "version": "0.46.0",
+      "description": "終端機顯示 mod(獨立選裝,不在任何 bundle 內)。重畫 Claude Code 的回覆:彩色主題(17 套)、表格、程式碼高亮與複製鈕、流程圖/時序圖/長條圖與折線圖、文字圖形、LaTeX。需要 Claude Code 2.1.287 以上,裝完 /reload 生效。只改外觀,不改行為。釘在 v0.49.0。",
+      "version": "0.49.0",
       "author": {
         "name": "Nahum Litvin"
       },
