@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gemini-notebook-api": {
+      "type": "http",
+      "url": "https://notebook.googleapis.com/mcp",
+      "headersHelper": "${CLAUDE_PLUGIN_ROOT}/scripts/get-headers.sh"
+    }
+  }
+}

@@ -78,6 +78,7 @@ Copyright (c) 2026 shooter2062424
 | `obsidian` | Obsidian（Steph Ango 等） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)（子目錄 `plugins/obsidian`，未釘版本），授權 MIT |
 | `unslop` | Damir Sokolovsky | [heydamir/unslop](https://github.com/heydamir/unslop)（釘在 commit `620163e`），授權 **CC BY 4.0**（可商用可改，須署名並連回上游） |
 | `pixelfx` | Patch | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)（釘在 commit `5294518`），授權 MIT；`gallery/fonts` 的 Patch Pixel 字型不在 MIT 範圍；部分特效改編自 Sprite Fusion（Hugo Duprez, MIT）與 Hollow Crown（rehan-remade, MIT），見上游 `NOTICE.md` |
+| `gemini-notebook` | Google（服務）；連線設定與腳本為本 repo 自製 | [Gemini Notebook API MCP](https://developers.google.com/notebook/docs/mcp)（`https://notebook.googleapis.com/mcp`），只有指標，沒有複製任何內容；服務受 Google 條款約束；本 plugin 的設定與腳本為 MIT |
 | `codebase-memory` | DeusData | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)（子目錄 `plugin`，釘在 commit cdfdf26），授權 MIT，內含第三方 tree-sitter 文法等見上游 `THIRD_PARTY.md` |
 | `prismantis` | Nahum Litvin | [NahumLitvin/prismantis](https://github.com/NahumLitvin/prismantis)（子目錄 `plugin`，釘在 v0.49.0），授權 MIT，內含第三方色票等見上游 `plugin/THIRD_PARTY_NOTICES.md` |
 | `pstack` | Michael Denyer(移植);原作 Lauren Tan (poteto)、Cursor | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(子目錄 `plugins/pstack`),授權 MIT,上游 `NOTICE.md` 保留各部分原始著作權 |

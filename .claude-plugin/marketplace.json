@@ -344,6 +344,11 @@
         "sprite-sheet",
         "gamedev"
       ]
+    },
+    {
+      "name": "gemini-notebook",
+      "source": "./plugins/gemini-notebook",
+      "description": "Google 官方 Gemini Notebook API 的 MCP 連線(獨立選裝,不在任何 bundle 內):建立 notebook、加入網頁/YouTube/文字/Markdown 來源、查詢來源狀態。用 headersHelper 透過 gcloud 現換一小時的 token,不用手動換。⚠️ Public Preview,僅限個人 Google 帳號;需 Google Cloud 專案與 gcloud 登入。你的 notebook 內容會送到 Google。"
     }
   ]
 }
