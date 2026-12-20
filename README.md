@@ -36,7 +36,7 @@ ai-grocery/
    │     ├─ storytelling/           # 口說與故事型內容的留人結構
    │     ├─ dumbify/                # 降低閱讀門檻與心智負擔
    │     └─ anti-ai-writing/        # 最後一道去 AI 味的濾網
-   ├─ knowledge-tools/              # 知識/學習類工具(rapid-learning、game-theory-skill)
+   ├─ knowledge-tools/              # 知識/學習類工具(rapid-learning、game-theory-skill、socratic-tutor、obsidian-knowledge-base)
    │  ├─ .claude-plugin/plugin.json
    │  └─ skills/rapid-learning/SKILL.md
    └─ investing-like-pro/           # 投資類工具
@@ -72,7 +72,7 @@ ai-grocery/
 | ↳ **content-tools** | agent-essentials 相依(本 marketplace)。內容寫作產線,見下方獨立列。 |
 | ↳ **knowledge-tools** | agent-essentials 相依(本 marketplace)。學習方法與思維框架,見下方獨立列。 |
 | ↳ **open-kimi-ppt** | agent-essentials 相依,來源 [shooter2062424/open-kimi-ppt-skill](https://github.com/shooter2062424/open-kimi-ppt-skill)。以 PPTD 格式做簡報的建立/編輯/仿製/匯出,產出可編輯專案 + 內嵌字型的 .pptx。 |
-| **knowledge-tools** | 知識與學習類工具。含 `rapid-learning`(NotebookLM 三提問快速學習法)、`game-theory-skill`(博弈論結構化思維工具:12 個一手來源提煉的 6 個核心原理,判斷局勢、找策略、要不要先出手、對方會怎麼反應)。 |
+| **knowledge-tools** | 知識與學習類工具。含 `rapid-learning`(NotebookLM 三提問快速學習法)、`game-theory-skill`(博弈論結構化思維工具:12 個一手來源提煉的 6 個核心原理,判斷局勢、找策略、要不要先出手、對方會怎麼反應)。 | 另含自製的 `obsidian-knowledge-base`(整理成 Obsidian 風格互相連結的知識庫,衝突並存互連,附 lint/rename 腳本;不需安裝 Obsidian)。
 | **investing-like-pro** | 投資類工具。**Agents**:`gooaye`(用股癌數百集 podcast 萃取的「投資思維框架」評斷一支股票好不好)、`google-nexus`(用 Google Nexus 五代理人框架做未來 N 日走勢預測+可解釋推理)、`valuation-bands`(用 EPS×本益比歷史分位把股價判成 特價/便宜/合理/昂貴/瘋狂 五檔)。**Skill**:`trading-math`(用期望值/系統設計/變異數/風險四大交易數學概念評斷一套交易系統會不會賺、能不能活久,反推部位大小、破產風險、復原數學,含 Python 計算腳本)。**教育用途,非投資建議。** |
 | **finance** | 金融/交易類工具。含 `ctbc-securities-api`(用 Python+pywin32 操作中國信託證券交易 API:登入/下單/查詢/回報,含 headless client 與回傳解析腳本)。**涉及真實下單與真錢,務必先用測試環境;非投資建議。** |
 | **web-design-tools** | 前端/網頁設計類工具。含 `modern-web-design` skill(Next.js+Tailwind+shadcn/ui 做現代網站:突破 AI 預設風格、捲動逐幀動畫管線、設計參考擷取、依受眾拆設計策略;含 ffmpeg 拆幀與 Playwright 擷取腳本)、`web-design-guidelines`(Vercel 介面規範審查)、`awesome-design-md`(84 份知名網站的 DESIGN.md 設計系統)。**相依**:`transitions-dev`、`playwright-cli`、`ai-design-skills`、`design`。 |

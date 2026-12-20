@@ -19,6 +19,7 @@ Copyright (c) 2026 shooter2062424
   - `plugins/agent-essentials/skills/python-style/`
   - `plugins/agent-essentials/skills/commit-format/`
   - `plugins/knowledge-tools/skills/rapid-learning/`
+  - `plugins/knowledge-tools/skills/obsidian-knowledge-base/`（含 `scripts/vault_tools.py`；語法概念參照 Obsidian 官方說明與 obsidianmd/obsidian-skills，未複製其文字）
   - `plugins/career-tools/skills/interview-personality/`
   - `plugins/finance/skills/ctbc-securities-api/`
   - `plugins/web-design-tools/skills/modern-web-design/`
