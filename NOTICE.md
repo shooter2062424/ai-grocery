@@ -23,6 +23,7 @@ Copyright (c) 2026 shooter2062424
   - `plugins/career-tools/skills/interview-personality/`
   - `plugins/finance/skills/ctbc-securities-api/`
   - `plugins/web-design-tools/skills/modern-web-design/`
+  - `plugins/web-design-tools/skills/ui-component-registries/`（只有使用流程，不含任何第三方元件原始碼；提到的 React Bits、Aceternity UI、Motion Primitives、Cult UI、Animate UI 各自授權不同，見該 skill 的授權段落）
   - `plugins/investing-like-pro/`（agents、scripts、references、`skills/trading-math/`）
 
 ## 二、Vendored 第三方 skill — 各自原授權

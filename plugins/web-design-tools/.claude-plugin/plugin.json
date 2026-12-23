@@ -1,7 +1,7 @@
 {
   "name": "web-design-tools",
-  "description": "前端/網頁設計類工具集。含 modern-web-design skill(用 Next.js+Tailwind+shadcn/ui 做出有質感的現代網站,涵蓋:突破 AI 預設風格、捲動逐幀動畫管線、Awwwards 設計參考擷取與重建、依受眾拆設計策略)、web-design-guidelines(Vercel 介面規範審查)與 awesome-design-md skill(84 份知名網站的 DESIGN.md 設計系統,指定品牌就照它的設計語言做 UI),並以 marketplace 相依帶入 transitions-dev(32 個可直接貼上的 CSS transition 與 motion token 校準)、playwright-cli(瀏覽器自動化,看實際渲染結果)與 ai-design-skills(高轉換 landing page 設計系統)。另有 line-art-animation skill(vendored,線稿風 SVG/TypeScript 動畫元件:會走路騎車的小人、晝夜循環場景),並以相依帶入 unslop(把 AI 味介面改成有自己性格的設計)。",
-  "version": "0.9.0",
+  "description": "前端/網頁設計類工具集。含 modern-web-design skill(用 Next.js+Tailwind+shadcn/ui 做出有質感的現代網站,涵蓋:突破 AI 預設風格、捲動逐幀動畫管線、Awwwards 設計參考擷取與重建、依受眾拆設計策略)、web-design-guidelines(Vercel 介面規範審查)與 awesome-design-md skill(84 份知名網站的 DESIGN.md 設計系統,指定品牌就照它的設計語言做 UI),並以 marketplace 相依帶入 transitions-dev(32 個可直接貼上的 CSS transition 與 motion token 校準)、playwright-cli(瀏覽器自動化,看實際渲染結果)與 ai-design-skills(高轉換 landing page 設計系統)。另有 line-art-animation skill(vendored,線稿風 SVG/TypeScript 動畫元件:會走路騎車的小人、晝夜循環場景),並以相依帶入 unslop(把 AI 味介面改成有自己性格的設計)。另有自製的 ui-component-registries skill(教 agent 用 shadcn CLI 從 React Bits、Aceternity UI、Motion Primitives、Cult UI、Animate UI 搜尋、預覽、安裝現成動畫元件,並說明授權與付費陷阱)。",
+  "version": "0.10.0",
   "author": {
     "name": "shooter2062424"
   },
@@ -28,7 +28,14 @@
     "line-art",
     "svg-animation",
     "redesign",
-    "anti-slop"
+    "anti-slop",
+    "shadcn",
+    "registry",
+    "react-bits",
+    "aceternity",
+    "motion-primitives",
+    "cult-ui",
+    "animate-ui"
   ],
   "dependencies": [
     "transitions-dev",

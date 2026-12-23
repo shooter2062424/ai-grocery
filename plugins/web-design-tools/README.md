@@ -10,6 +10,7 @@
 | skill | `awesome-design-md` | 84 份從知名網站(Stripe、Linear、Apple、Notion、Vercel、Airbnb、Tesla…)萃取的 `DESIGN.md` 設計系統文件:色彩、字級、圓角、間距、元件與 Do / Don't。指定品牌就照它的設計語言做 UI。`SKILL.md` 內有完整索引。 |
 | skill | `web-design-guidelines` | Vercel 的 Web Interface Guidelines 審查:丟檔案或 glob,逐條檢查 UI 程式碼的無障礙與 UX 規範,輸出簡潔 `file:line` 清單。每次審查從上游即時抓最新規則,所以需要連網。 |
 | skill | `line-art-animation` | 線稿風動畫元件(SVG + TypeScript):一支細筆畫出會走路、騎車、有反應的小人與動物,場景有風、亮燈的窗與晝夜循環,可逐格檢查、可匯出影片。 |
+| skill | `ui-component-registries` | **自製**。教 agent 用 shadcn CLI 從 React Bits、Aceternity UI、Motion Primitives、Cult UI、Animate UI 搜尋、預覽(`view`、`--dry-run`)、安裝現成的動畫元件,取代用文字跟 AI 形容效果。含各庫授權(React Bits 與 Animate UI 是 MIT + Commons Clause)與付費層的注意事項、使用者貼連結時怎麼找對應元件。**不含任何第三方元件原始碼。** |
 | 相依 plugin | `transitions-dev`、`playwright-cli`、`ai-design-skills`、`design`、`unslop` | 見下。 |
 
 ## 相依 plugin(自動一起安裝)
@@ -72,6 +73,12 @@ claude plugin install web-design-tools@ai-grocery         # transitions-dev 會�
 複製了 `SKILL.md`、`lib/`、`references/`、`scripts/`、`examples/` 與建置設定;`SKILL.md` 只在 `description` 結尾附加繁中觸發詞。
 沒收的:`media/`(約 7MB 的示範影片與截圖)、`package-lock.json`、`README.md`(內嵌媒體),要看請去上游。
 上游是 2026-11 才發表的新專案,沒有 git tag。
+
+## 關於 ui-component-registries
+
+這個 skill 是本 repo 自製,只有流程與注意事項,**沒有複製任何元件**:元件安裝時才用 shadcn CLI 從各庫原站抓到使用者自己的專案。
+React Bits 與 Animate UI 的授權是 MIT + Commons Clause(禁止把軟體本身販售),所以不能 vendored 進這個 marketplace;外部參照也沒有意義,因為它們不是 Claude plugin。
+只適用 React 專案。Skillry(付費 skill 市集)與 libraries.dev(無法確認內容)沒有收錄。
 
 ## 關於 design 的連接器
 
