@@ -1,6 +1,4 @@
 {
-  "tempers": ["quiet", "lively", "loud"],
-  "kinds": ["place", "service", "product", "tech", "software", "gaming"],
   "id": "window-parallax",
   "name": "Window parallax",
   "kind": "scroll",
@@ -10,18 +8,13 @@
   "trigger": "scroll",
   "cost": "low",
   "webgl": 0,
-  "tones": [
-    "warm",
-    "editorial",
-    "product"
-  ],
-  "intensity": "quiet",
+  "pages": [],
+  "retired": "Not dealt: it moves a photograph against the scroll, a parallax that reads as a template trick on every kind; a wide photograph stands still in its frame.",
   "look": "One wide photograph seen through a frame moves a little slower than the page, so the frame reads as a window onto a larger picture.",
   "reduced": "The photograph stands.",
-  "phone": "It runs on a phone with two thirds of the travel: the photograph still moves a little slower than the page in its frame.",
-  "phoneRuns": true,
+  "phone": "The photograph stands in its frame.",
   "maxPerPage": 1,
-  "weight": 0.3,
+  "weight": 0,
   "needs": {
     "photo": true
   },

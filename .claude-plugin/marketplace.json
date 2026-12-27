@@ -32,7 +32,8 @@
     {
       "name": "taste-skill",
       "source": "./plugins/taste-skill",
-      "description": "agent-essentials 相依。Taste Skill 2.6(Leonxlnx 原作,MIT)的精簡版,vendored 在本 repo:設計、檢查有質感的網站、landing page、作品集與儀表板(taste-skill),與介面文案(taste-copywriting)。每張照片只留 1200px 版,安裝不用再另外 clone 約 100MB 的上游 repo。"
+      "description": "agent-essentials 相依。Taste Skill 2.5.1(Leonxlnx 原作,MIT)的精簡版,vendored 在本 repo:設計有質感的公司網站、產品頁與作品集,含真實照片與瀏覽器檢查閘。圖庫照片只留 1200px 版,安裝不用再另外 clone 上游。",
+      "version": "2.5.1"
     },
     {
       "name": "open-kimi-ppt",

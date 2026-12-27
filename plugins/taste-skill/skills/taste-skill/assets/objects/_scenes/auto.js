@@ -39,9 +39,7 @@ const srcOf = s => {
 };
 
 export async function mountAll(root = document) {
-  // (a section's scene role, data-scene="bleed" and the six others, is no object to mount)
-  const ROLES = ['bleed', 'display', 'object', 'screen', 'split', 'quiet', 'practical'];
-  const els = [...root.querySelectorAll('[data-scene]')].filter(el => !claimed.has(el) && !ROLES.includes(el.dataset.scene));
+  const els = [...root.querySelectorAll('[data-scene]')].filter(el => !claimed.has(el));
   els.forEach(el => claimed.add(el));
   // one moving scene per group
   const groups = new Map();

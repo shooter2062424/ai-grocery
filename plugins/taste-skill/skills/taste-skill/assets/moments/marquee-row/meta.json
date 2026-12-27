@@ -1,6 +1,4 @@
 {
-  "tempers": ["quiet", "lively", "loud"],
-  "kinds": ["place", "service", "product", "tech", "software", "gaming"],
   "id": "marquee-row",
   "name": "Marquee row",
   "kind": "scroll",
@@ -10,33 +8,18 @@
   "trigger": "loop",
   "cost": "low",
   "webgl": 0,
-  "tones": [
-    "playful",
+  "pages": [
     "tech",
-    "warm",
-    "editorial",
-    "product"
+    "gaming",
+    "software"
   ],
-  "intensity": "lively",
-  "look": "One row of client words, trades, cities or formats moves slowly sideways in a loop, fading at both edges, the first word whole as it starts; it pauses under the pointer and has a pause button after the row, never over a word.",
+  "look": "One row of client words, trades, cities or formats moves slowly sideways in a loop, fading at both edges; it pauses under the pointer and has a pause button.",
   "reduced": "The words stand in a wrapped row.",
-  "phone": "It runs on a phone, slower and with a narrower fade, the pause button after the row.",
-  "phoneRuns": true,
+  "phone": "The words stand in a wrapped row; nothing runs.",
   "maxPerPage": 1,
   "weight": 0.8,
   "needs": {
-    "list": ["names:6"],
-    "words": "6 to 14 real words (trades, cities, formats), never logos and never invented clients",
-    "carry": [
-      "list"
-    ]
-  },
-  "text": {
-    "sel": ".mo-mq__track:not(.mo-mq__clone) > *",
-    "items": [
-      6,
-      14
-    ]
+    "words": "6 to 14 real words (trades, cities, formats), never logos and never invented clients"
   },
   "avoidWith": [],
   "states": {
@@ -52,6 +35,5 @@
       "see": true,
       "wait": 5200
     }
-  },
-  "counts": false
+  }
 }

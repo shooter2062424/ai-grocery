@@ -28,7 +28,7 @@ output-style 與 skill 版的 `eli5` 差別:**風格是整個 session 都套用,
 |---|---|---|
 | `caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 穴居人講話模式,實測砍約 65% 輸出 token,技術準確度不變。 |
 | `mattpocock-skills` | [mattpocock/skills](https://github.com/mattpocock/skills) | 工程工作流與生產力(上游 v1.3.1,27 個 skill):grilling、to-spec / to-tickets / implement-spec、TDD、code review、triage、domain modeling、pr、retro、handoff、writing-for-agents 等。 |
-| `taste-skill` | 本 marketplace 的 vendored 精簡版,原作 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(MIT) | Taste Skill 2.6:設計並檢查有質感的網站、landing page、作品集、儀表板,與介面文案。 |
+| `taste-skill` | 本 marketplace 的 vendored 精簡版(v2.5.1),原作 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(MIT) | 設計有質感的公司網站、產品頁與作品集,含真實照片與瀏覽器檢查閘。 |
 | `open-kimi-ppt` | [shooter2062424/open-kimi-ppt-skill](https://github.com/shooter2062424/open-kimi-ppt-skill) | 以 PPTD 格式做簡報:建立/編輯/仿製/匯出,產出可編輯專案 + 內嵌字型的 .pptx。 |
 | `asd-ste100` | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)(MIT) | 把有歧義的英文改寫成 ASD-STE100 簡化技術英文,給 agent 或下游系統讀的 tool description、錯誤訊息、指令、system prompt、狀態回報。附 `ste-lint.py` 結構規則 linter。 |
 | `pstack` | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(原作 [Lauren Tan / poteto](https://github.com/cursor/plugins/tree/main/pstack),MIT) | 「想跑得快,先挖得深」。63 個 skill(`poteto-mode`、`principle-*` 工程原則、`tdd`、`deslop`、`unslop`、`babysit`、`fix-ci`、`interrogate`、`architect`、`arena`…)加 agents 與 hooks。插件在上游 repo 的 `plugins/pstack` 子目錄,用 `git-subdir` 來源參照。 |

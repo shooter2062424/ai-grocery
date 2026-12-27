@@ -26,8 +26,10 @@ SRCSET_RE : re.Pattern[str] = re.compile(r'\b((?:image)?srcset)="([^"]*)"')
 SRC_RE    : re.Pattern[str] = re.compile(r'\bsrc="([^"]*)"')
 DIM_RE    : re.Pattern[str] = re.compile(r'\b(width|height)="(\d+)"')
 BIG_SIZE  : re.Pattern[str] = re.compile(r"-(1600|1800|2144|2400)\.webp")
-DROP_DIRS : tuple[str, ...] = ("assets/icons/demo",)
-DROP_FILES: tuple[str, ...] = ("assets/icons/demo.html",)
+# Demo folders stay: references/icons.md and assets/diagrams/*.html point at assets/icons/demo/.
+# Dropping them left dangling links (found in v2.6.0 slim, 2026-12-27).
+DROP_DIRS : tuple[str, ...] = ()
+DROP_FILES: tuple[str, ...] = ()
 TRIGGERS  : dict[str, str]  = {
     "taste-skill"      : "（繁中觸發詞：設計網站、做網站、首頁設計、landing page、作品集網站、產品頁、儀表板設計、改版、重新設計、AI 味太重、看起來很制式、質感網頁。）",
     "taste-copywriting": "（繁中觸發詞：網站文案、介面文案、按鈕文字、產品描述、導覽列文字、表單文案、錯誤訊息文字、改寫成白話。）",
@@ -245,7 +247,8 @@ def build(src: Path, out: Path) -> dict[str, int]:
     out.mkdir(parents=True)
     shutil.copytree(src / "skills", out / "skills")
     shutil.copy(src / "LICENSE", out / "LICENSE")
-    shutil.copytree(src / ".claude-plugin", out / ".claude-plugin")
+    if (src / ".claude-plugin").is_dir():
+        shutil.copytree(src / ".claude-plugin", out / ".claude-plugin")
     skill = out / "skills" / "taste-skill"
     stats = {"photos_removed": 0, "html_rewritten": 0, "json_rewritten": 0, "index_entries_removed": 0}
     for f in sorted((skill / "assets" / "photos" / "img").glob("*.webp")):
@@ -268,7 +271,8 @@ def build(src: Path, out: Path) -> dict[str, int]:
             stats["json_rewritten"] += int(rewrite_json_file(f))
     stats["index_entries_removed"] = trim_photos_json(skill / "assets" / "photos" / "photos.json")
     for name, text in TRIGGERS.items():
-        append_triggers(out / "skills" / name / "SKILL.md", text)
+        if (out / "skills" / name / "SKILL.md").is_file():
+            append_triggers(out / "skills" / name / "SKILL.md", text)
     return stats
 
 

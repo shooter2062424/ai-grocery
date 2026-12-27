@@ -1,7 +1,7 @@
 {
   "name": "taste-skill",
-  "version": "2.6.0",
-  "description": "Taste Skill 2.6(Leonxlnx 原作,MIT,本 marketplace 的精簡版):幫 agent 設計並檢查有質感的網站、landing page、作品集與儀表板。每次先從 brief 抽一個設計方向,做完用本機瀏覽器檢查。含 taste-skill(設計)與 taste-copywriting(介面文案)兩個 skill。精簡:每張圖庫照片只留 1200px 版,拿掉 icons 示範頁;SKILL.md 只多一行繁中觸發詞。",
+  "version": "2.5.1",
+  "description": "Taste Skill 2.5.1(Leonxlnx 原作,MIT,本 marketplace 的精簡版):幫 agent 設計有質感的公司網站、產品頁與作品集,含真實照片、版面系統、捲動與互動的檢查閘(finish gate,在真實瀏覽器中檢查 1440 與 390 寬度)。精簡:圖庫照片只留 1200px 版,約 31MB 檢出,不含 2.6 新增的 copywriting skill。",
   "author": {
     "name": "leonxlnx",
     "email": "hello@tasteskill.dev"
@@ -16,10 +16,6 @@
     "taste",
     "ui",
     "websites",
-    "copywriting"
-  ],
-  "skills": [
-    "./skills/taste-skill",
-    "./skills/taste-copywriting"
+    "landing-page"
   ]
 }

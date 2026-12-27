@@ -1,36 +1,22 @@
 {
-  "tempers": ["quiet", "lively", "loud"],
-  "kinds": ["place", "service", "product", "tech", "software", "gaming"],
   "id": "word-rotate",
   "name": "Word rotates",
   "kind": "text",
   "fits": [
-    "hero",
-    "statement",
-    "closing"
+    "hero"
   ],
   "trigger": "loop",
   "cost": "low",
   "webgl": 0,
-  "tones": [
-    "playful",
-    "tech",
-    "product",
-    "warm"
-  ],
-  "intensity": "lively",
-  "look": "The authored word stays in the heading.",
+  "pages": [],
+  "retired": "Not dealt: the word hero carries its own live word (layout-v4.md), and a second rotating word in a headline repeats it.",
+  "look": "One word of the headline changes every two seconds, sliding up out of its mask as the next rises in, underlined in the accent; three rounds, then it rests.",
   "reduced": "The written word stands.",
-  "phone": "The written word stands.",
-  "phoneRuns": false,
+  "phone": "The written word stands; the other words are not shown.",
   "maxPerPage": 1,
   "weight": 0,
-  "retired": "The heading keeps its authored wording at every temper.",
   "needs": {
-    "words": "An h1 or h2 with two to four alternatives in the brief. Refuse it if the widest word changes the line count at 390px.",
-    "carry": [
-      "words"
-    ]
+    "words": "a headline with one word that can take 2 to 4 alternatives (what the product is for)"
   },
   "avoidWith": [],
   "states": {

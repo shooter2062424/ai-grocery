@@ -24,7 +24,7 @@ ai-grocery/
    │     ├─ commit-format/          # commit 訊息:[type] msg、無署名 trailer
    │     ├─ humanizer-zh-tw/        # 去除文字的 AI 生成痕跡(繁中)
    │     └─ html-artifacts/         # 該用版面說清楚的內容 → 單檔 HTML
-   ├─ taste-skill/                  # Taste Skill 2.6 精簡版(vendored:taste-skill、taste-copywriting)
+   ├─ taste-skill/                  # Taste Skill 2.5.1 精簡版(vendored:taste-skill)
    ├─ viz-tools/                    # 圖解與圖表(vendored:archify、lieflat-charts;相依:diagram-design)
    │  ├─ .claude-plugin/plugin.json
    │  └─ skills/
@@ -66,7 +66,7 @@ ai-grocery/
 | **agent-essentials** | 「用 AI Agent 就一定要裝的那一包」。**Output style**:`eli5`(整個 session 都用解釋給指定對象聽的方式回答)。**Skills**:`eli5`(單次觸發版)、`python-style`(Python docstring、型別標註、宣告對齊規則)、`commit-format`(`[type] msg` commit 格式、無署名 trailer)、`humanizer-zh-tw`(去除文字的 AI 生成痕跡)、`html-artifacts`(該用版面/圖表說清楚的內容改產出單檔 HTML)。**Command**:`/agent-essentials:setup`(相依沒生效時排查用)。以 `plugin.json` 的 `dependencies` 宣告九個相依 plugin(下方九列),**安裝時自動一起裝**。 |
 | ↳ **caveman** | agent-essentials 相依,來源 [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)。穴居人講話模式,實測砍約 65% 輸出 token,技術準確度不變(靠 SessionStart hook,裝完要重開 session)。 |
 | ↳ **mattpocock-skills** | agent-essentials 相依,來源 [mattpocock/skills](https://github.com/mattpocock/skills)。工程工作流與生產力 skills(v1.3.1,27 個):grilling / grill-me / grill-with-docs、to-spec → to-tickets → implement-spec 的規格到實作流程、tdd、code-review、triage、diagnosing-bugs、domain-modeling、codebase-design、improve-codebase-architecture、pr、retro、handoff、teach、writing-for-agents 等。 |
-| ↳ **taste-skill** | agent-essentials 相依(本 marketplace,**vendored 精簡版**)。Taste Skill 2.6 的設計與介面文案 skill,來源 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(MIT)。上游整包約 97MB,這裡每張照片只留 1200px 版、拿掉示範頁,見 [plugin README](plugins/taste-skill/README.md)。 |
+| ↳ **taste-skill** | agent-essentials 相依(本 marketplace,**vendored 精簡版**)。Taste Skill 2.5.1 的設計 skill,來源 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(MIT)。為什麼是 2.5.1 而不是 2.6:2.6 的 repo 一包就 97MB,超過安裝時 clone 的時限;見 [plugin README](plugins/taste-skill/README.md)。 |
 | ↳ **asd-ste100** | agent-essentials 相依,來源 [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)(MIT)。把有歧義的英文改寫成 ASD-STE100 簡化技術英文,給 agent 讀的 tool description、錯誤訊息、指令不會被誤讀。 |
 | ↳ **pstack** | agent-essentials 相依,來源 [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(原作 Lauren Tan / poteto)。63 個工程原則與 agent 工作流 skill,見下方外部參照表。 |
 | ↳ **viz-tools** | agent-essentials 相依(本 marketplace)。圖解與圖表,見下方獨立列。 |
@@ -149,7 +149,7 @@ vendored 時唯一的修改是在 `SKILL.md` frontmatter 的 `description` 後�
 | `awesome-design-md` | VoltAgent | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT | `web-design-tools` | 84 份知名網站的 `DESIGN.md`(色彩、字級、間距、元件、Do / Don't)。「做成像 Stripe / Linear 那樣」不用再憑感覺 —— 讓 agent 讀那份設計系統文件,產出的 UI 跟著同一套 token。 |
 | `line-art-animation` | JDhruv14 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | MIT | `web-design-tools` | 線稿風 SVG/TypeScript 動畫元件(會走路騎車的小人、晝夜循環場景)。沒收 `media/` 示範影片。 |
 | `socratic-tutor` | Jane Street Group | [janestreet/agent_skills](https://github.com/janestreet/agent_skills)(只取 `socratic-tutor/`) | MIT | `knowledge-tools` | 蘇格拉底式家教:診斷、0-5 級技能地圖、間隔複習、期末評測。你明說「教我/考我」才觸發。 |
-| `taste-skill`、`taste-copywriting` | Leonxlnx | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(commit `033b4aa`,v2.6.0) | MIT | `taste-skill`(獨立 plugin,`agent-essentials` 相依) | 設計並檢查有質感的網站、landing page、作品集、儀表板;介面文案。**精簡版**:圖庫照片只留 1200px、拿掉 icons 示範頁,其餘不動。 |
+| `taste-skill` | Leonxlnx | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(v2.5.1 tag,commit `f6b7657`) | MIT | `taste-skill`(獨立 plugin,`agent-essentials` 相依) | 設計有質感的公司網站、產品頁與作品集,含真實照片與瀏覽器檢查閘。**精簡版**:圖庫照片只留 1200px,未收 2.6 的 copywriting skill 與 repo 開發檔。 |
 | `humanizer-zh-tw` | kevintsai1202(上游 op7418/humanizer-zh、blader/humanizer) | [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | 見上游 repo | `agent-essentials` | 繁中版的去 AI 味:誇大象徵、宣傳語言、破折號過度、三段式法則、否定式排比,一條條抓出來改掉。 |
 | `html-artifacts` | dogum | [dogum/html-artifacts](https://github.com/dogum/html-artifacts) | 見上游 repo | `agent-essentials` | 判斷「這件事該用版面講」而不是硬塞 markdown,然後產出自帶樣式的單檔 HTML。 |
 
