@@ -1,5 +1,10 @@
 # taste-skill 精簡版:為什麼、怎麼做、驗證結果
 
+> **目前收錄的是 v2.5.1 精簡版**(commit 0196501,取代先前的 2.6 精簡版)。
+> 2.5.1:tag 檢出 41 MB、pack 28.6 MiB;精簡後約 31 MB。只收 `taste-skill`,不收 2.6 的 `taste-copywriting`。
+> 圖庫照片只留 1200px(拿掉 37 個未被模板引用的大尺寸檔),`icons/demo` 保留。
+> 下面「2.6 精簡版」的段落是換版前的紀錄,數字與結論仍對應 2.6。
+
 日期:2026-12-27。起因:另一個 session 回報 `PowerfullComputer` 的設定腳本在安裝 `agent-essentials` 時失敗,git clone `Leonxlnx/taste-skill` 超過 120 秒。使用者決定:taste skill 仍要能裝,把它併進本 repo 並精簡。
 
 ## 問題
