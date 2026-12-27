@@ -24,6 +24,7 @@ ai-grocery/
    │     ├─ commit-format/          # commit 訊息:[type] msg、無署名 trailer
    │     ├─ humanizer-zh-tw/        # 去除文字的 AI 生成痕跡(繁中)
    │     └─ html-artifacts/         # 該用版面說清楚的內容 → 單檔 HTML
+   ├─ taste-skill/                  # Taste Skill 2.6 精簡版(vendored:taste-skill、taste-copywriting)
    ├─ viz-tools/                    # 圖解與圖表(vendored:archify、lieflat-charts;相依:diagram-design)
    │  ├─ .claude-plugin/plugin.json
    │  └─ skills/
@@ -65,7 +66,7 @@ ai-grocery/
 | **agent-essentials** | 「用 AI Agent 就一定要裝的那一包」。**Output style**:`eli5`(整個 session 都用解釋給指定對象聽的方式回答)。**Skills**:`eli5`(單次觸發版)、`python-style`(Python docstring、型別標註、宣告對齊規則)、`commit-format`(`[type] msg` commit 格式、無署名 trailer)、`humanizer-zh-tw`(去除文字的 AI 生成痕跡)、`html-artifacts`(該用版面/圖表說清楚的內容改產出單檔 HTML)。**Command**:`/agent-essentials:setup`(相依沒生效時排查用)。以 `plugin.json` 的 `dependencies` 宣告九個相依 plugin(下方九列),**安裝時自動一起裝**。 |
 | ↳ **caveman** | agent-essentials 相依,來源 [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)。穴居人講話模式,實測砍約 65% 輸出 token,技術準確度不變(靠 SessionStart hook,裝完要重開 session)。 |
 | ↳ **mattpocock-skills** | agent-essentials 相依,來源 [mattpocock/skills](https://github.com/mattpocock/skills)。工程工作流與生產力 skills(v1.3.1,27 個):grilling / grill-me / grill-with-docs、to-spec → to-tickets → implement-spec 的規格到實作流程、tdd、code-review、triage、diagnosing-bugs、domain-modeling、codebase-design、improve-codebase-architecture、pr、retro、handoff、teach、writing-for-agents 等。 |
-| ↳ **taste-skill** | agent-essentials 相依,來源 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)。前端設計美感:brutalist / minimalist / soft / redesign / stitch 與 image-to-code。 |
+| ↳ **taste-skill** | agent-essentials 相依(本 marketplace,**vendored 精簡版**)。Taste Skill 2.6 的設計與介面文案 skill,來源 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(MIT)。上游整包約 97MB,這裡每張照片只留 1200px 版、拿掉示範頁,見 [plugin README](plugins/taste-skill/README.md)。 |
 | ↳ **asd-ste100** | agent-essentials 相依,來源 [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)(MIT)。把有歧義的英文改寫成 ASD-STE100 簡化技術英文,給 agent 讀的 tool description、錯誤訊息、指令不會被誤讀。 |
 | ↳ **pstack** | agent-essentials 相依,來源 [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)(原作 Lauren Tan / poteto)。63 個工程原則與 agent 工作流 skill,見下方外部參照表。 |
 | ↳ **viz-tools** | agent-essentials 相依(本 marketplace)。圖解與圖表,見下方獨立列。 |
@@ -104,7 +105,6 @@ ai-grocery/
 |---|---|---|---|
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | JuliusBrussee | `caveman` plugin,`agent-essentials` 相依 | 穴居人講話模式。砍掉冠詞、贅字、客套與鋪陳,只留技術內容,實測省約 65% 輸出 token 而準確度不變。分 lite / full / ultra 與文言文變體,靠 SessionStart hook 全程生效。 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | `mattpocock-skills` plugin,`agent-essentials` 相依 | 一整套工程工作流與生產力 skill(上游 v1.3.1,27 個)。`grilling` / `grill-me` / `grill-with-docs`(逼問你的計畫直到站得住腳)、`to-spec` → `to-tickets` → `implement-spec`(從規格到工單到實作)、`tdd`(red-green-refactor)、`code-review`(標準面 + 規格面雙軸審查)、`triage`、`diagnosing-bugs`、`domain-modeling`、`codebase-design` / `improve-codebase-architecture`、`pr`、`retro`、`handoff`、`teach`、`writing-for-agents`(怎麼寫 CLAUDE.md 跟 skill)等。外部參照,永遠跟上游最新版。 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Leonxlnx | `taste-skill` plugin,`agent-essentials` 相依 | 前端美感的解毒劑。把「一看就是 AI 做的」那種預設風格擋掉,提供 brutalist / minimalist / high-end / redesign / stitch 等明確設計方向,外加 image-to-code 與圖像生成的設計參考流程。 |
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | danyuchn(Dustin Yuchen Teng) | `asd-ste100` plugin,`agent-essentials` 相依 | ASD-STE100(航太業為防止技師誤讀維修指令而訂的受控英文)借來給「沒有人類可以消歧義」的讀者用:agent 或下游系統要解析的 tool description、錯誤訊息、agent 間指令、system prompt、狀態回報。一詞一義、短句、主動語態、祈使句;附 `ste-lint.py` 對結構規則做機械檢查。 |
 | [flightdeckhq/flightdeck](https://github.com/flightdeckhq/flightdeck) | Omri Arnon | `flightdeck` plugin(獨立選裝,`git-subdir` 指向 `plugin/` 子目錄,釘在 v0.8.0) | 自架的 agent 可觀測與控制平面:每次 LLM 呼叫、工具使用與 MCP 事件即時串流到儀表板,有逐 agent 時間軸與全艦隊即時動態。plugin 本身只有 hook 加一個說明用 skill(8 種 hook 事件、共 23 個 hook);真正的服務要自己架。為什麼沒掛進 `agent-essentials`:它會把整個 session 的事件往外送,必須由使用者自己決定要不要裝、送去哪。為什麼釘版本:上游 marketplace 也釘 v0.8.0。Apache-2.0。 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian(Steph Ango / kepano 等) | `obsidian` plugin(獨立選裝,`git-subdir` 指向 `plugins/obsidian` 子目錄) | Obsidian 官方的 agent skills,共 7 個:obsidian-markdown、obsidian-bases、json-canvas、obsidian-cli、obsidian-headless、defuddle、knap。為什麼沒掛進 `agent-essentials`:只有用 Obsidian 的人才需要。為什麼沒釘版本:上游沒有 git tag,跟最新版走。MIT。 |
@@ -149,6 +149,7 @@ vendored 時唯一的修改是在 `SKILL.md` frontmatter 的 `description` 後�
 | `awesome-design-md` | VoltAgent | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT | `web-design-tools` | 84 份知名網站的 `DESIGN.md`(色彩、字級、間距、元件、Do / Don't)。「做成像 Stripe / Linear 那樣」不用再憑感覺 —— 讓 agent 讀那份設計系統文件,產出的 UI 跟著同一套 token。 |
 | `line-art-animation` | JDhruv14 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | MIT | `web-design-tools` | 線稿風 SVG/TypeScript 動畫元件(會走路騎車的小人、晝夜循環場景)。沒收 `media/` 示範影片。 |
 | `socratic-tutor` | Jane Street Group | [janestreet/agent_skills](https://github.com/janestreet/agent_skills)(只取 `socratic-tutor/`) | MIT | `knowledge-tools` | 蘇格拉底式家教:診斷、0-5 級技能地圖、間隔複習、期末評測。你明說「教我/考我」才觸發。 |
+| `taste-skill`、`taste-copywriting` | Leonxlnx | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)(commit `033b4aa`,v2.6.0) | MIT | `taste-skill`(獨立 plugin,`agent-essentials` 相依) | 設計並檢查有質感的網站、landing page、作品集、儀表板;介面文案。**精簡版**:圖庫照片只留 1200px、拿掉 icons 示範頁,其餘不動。 |
 | `humanizer-zh-tw` | kevintsai1202(上游 op7418/humanizer-zh、blader/humanizer) | [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | 見上游 repo | `agent-essentials` | 繁中版的去 AI 味:誇大象徵、宣傳語言、破折號過度、三段式法則、否定式排比,一條條抓出來改掉。 |
 | `html-artifacts` | dogum | [dogum/html-artifacts](https://github.com/dogum/html-artifacts) | 見上游 repo | `agent-essentials` | 判斷「這件事該用版面講」而不是硬塞 markdown,然後產出自帶樣式的單檔 HTML。 |
 

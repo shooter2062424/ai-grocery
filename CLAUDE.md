@@ -88,6 +88,10 @@ source 改用 `git-subdir`：`{ "source": "git-subdir", "url": "<owner>/<repo>",
 - 相依名字預設在**本 marketplace** 解析，所以被宣告成 dependency 的 plugin **一定也要列在
   `marketplace.json` 的 `plugins` 裡**，否則解析不到。這也是為什麼不需要 `allowCrossMarketplaceDependenciesOn`。
 - 上游 plugin 的 `name` 不能跟本 repo 已有的 plugin 撞名。撞名就改用 vendored 路線，或請使用者決定。
+- **上游很大時不要外部參照**：`git clone --depth 1` 的 pack 超過約 50MB 的 plugin（例如 taste-skill 2.6，97MB），
+  在網路慢的環境會因為 120 秒 git clone 逾時，讓整個 `agent-essentials` 安裝失敗，而且失敗後重跑不會補齊相依。
+  授權允許的話改成 vendored 精簡版，並附可重現的建置腳本與對照測試記錄。範例見 `plugins/taste-skill/` 與
+  `docs/research/taste-skill-slim.md`。
 
 ### 路線 B：vendored 收錄（對方只是 skill）
 

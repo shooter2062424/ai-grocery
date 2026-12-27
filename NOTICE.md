@@ -43,6 +43,7 @@ Copyright (c) 2026 shooter2062424
 | `plugins/web-design-tools/skills/awesome-design-md/` | VoltAgent | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT（`LICENSE` 隨附；`SKILL.md` 與索引為本 repo 撰寫，`design-md/` 逐字未改） |
 | `plugins/web-design-tools/skills/line-art-animation/` | JDhruv14 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)（沒收 `media/`、`package-lock.json`、`README.md`） | MIT（`LICENSE` 隨附；`SKILL.md` 只附加繁中觸發詞） |
 | `plugins/knowledge-tools/skills/socratic-tutor/` | Jane Street Group, LLC | [janestreet/agent_skills](https://github.com/janestreet/agent_skills)（只取 `socratic-tutor/`） | MIT（`LICENSE.md` 隨附；`SKILL.md` 只附加繁中觸發詞） |
+| `plugins/taste-skill/` | Leonxlnx | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)（commit `033b4aa`，v2.6.0）；精簡版，建置腳本見 `docs/research/taste-skill-slim/` | MIT（`LICENSE` 隨附）。內含 Unsplash License 與 CC0／公有領域的圖庫照片，字型為 OFL（上游 `OFL.txt` 隨附），逐項出處見 skill 內 `assets/photos/photos.json` 與各 `credits` 檔 |
 | `plugins/agent-essentials/skills/humanizer-zh-tw/` | kevintsai1202 | [kevintsai1202/Humanizer-zh-TW](https://github.com/kevintsai1202/Humanizer-zh-TW) | 以上游 repo 為準（上游再上游：op7418/humanizer-zh、blader/humanizer） |
 | `plugins/agent-essentials/skills/html-artifacts/` | dogum | [dogum/html-artifacts](https://github.com/dogum/html-artifacts) | 以上游 repo 為準 |
 
@@ -72,7 +73,6 @@ Copyright (c) 2026 shooter2062424
 |---|---|---|
 | `caveman` | JuliusBrussee | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) |
 | `mattpocock-skills` | Matt Pocock | [mattpocock/skills](https://github.com/mattpocock/skills) |
-| `taste-skill` | Leonxlnx | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | `open-kimi-ppt` | shooter2062424 | [shooter2062424/open-kimi-ppt-skill](https://github.com/shooter2062424/open-kimi-ppt-skill) |
 | `diagram-design` | Cathryn Lavery | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | `asd-ste100` | danyuchn（Dustin Yuchen Teng） | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)，授權 MIT |

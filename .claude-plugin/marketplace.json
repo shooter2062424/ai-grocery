@@ -31,11 +31,8 @@
     },
     {
       "name": "taste-skill",
-      "source": {
-        "source": "github",
-        "repo": "Leonxlnx/taste-skill"
-      },
-      "description": "agent-essentials 相依。前端設計美感 skills:brutalist、minimalist、soft、redesign、stitch 等風格與 image-to-code。"
+      "source": "./plugins/taste-skill",
+      "description": "agent-essentials 相依。Taste Skill 2.6(Leonxlnx 原作,MIT)的精簡版,vendored 在本 repo:設計、檢查有質感的網站、landing page、作品集與儀表板(taste-skill),與介面文案(taste-copywriting)。每張照片只留 1200px 版,安裝不用再另外 clone 約 100MB 的上游 repo。"
     },
     {
       "name": "open-kimi-ppt",
